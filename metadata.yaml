@@ -1,0 +1,6 @@
+name: astrbot_plugin_bilibili_adapter
+display_name: 噼里啪啦适配器！
+desc: 将Bilibili直播间的弹幕、礼物、主站评论\at等事件适配为Onebot事件。
+version: v1.1.0 # 插件版本号。格式：v1.1.1 或者 v1.1
+author: 星空凌
+repo: 

@@ -1,0 +1,9 @@
+# Bilibili 直播弹幕适配器配置
+# 请填写你的 Bilibili 直播间信息
+
+# 直播间房间号
+room_id: 22900497
+
+# B站登录凭证 SESSDATA
+# 获取方式：登录B站后，在浏览器开发者工具 -> Application -> Cookies -> SESSDATA
+sessdata: ""

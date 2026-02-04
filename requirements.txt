@@ -1,0 +1,10 @@
+# Bilibili Live Danmaku Adapter for AstrBot
+# Core dependencies for Bilibili live stream integration
+
+# HTTP client for making requests to Bilibili API
+aiohttp>=3.9.0,<4.0.0
+
+# Bilibili live streaming client library
+git+https://github.com/xfgryujk/blivedm.git
+
+
